@@ -1,0 +1,6 @@
+DATA/
+**/data-page.json
+**/khach-hang.json
+*.bak
+*.zip
+.env*
